@@ -1,3 +1,7 @@
-function addTask(task){     console.log("Task added:", task); 
-} 
-addTask("Learn Git"); 
+function addTask(task){
+console.log("Task added:", task);
+}
+addTask("Learn Git");
+function deleteTask(task){
+console.log("Task deleted:", task);
+}
